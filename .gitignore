@@ -1,0 +1,14 @@
+# Rojo / Roblox Build-Artefakte
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm
+*.rbxmx
+
+# Rojo Session-Dateien
+sourcemap.json
+
+# Betriebssystem
+.DS_Store
+Thumbs.db

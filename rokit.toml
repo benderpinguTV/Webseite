@@ -1,0 +1,7 @@
+# Toolchain-Pinning via Rokit (https://github.com/rojo-rbx/rokit)
+# Installation: rokit install
+# Alternativ ohne Rokit: cargo install rojo  ODER  Binary von
+# https://github.com/rojo-rbx/rojo/releases herunterladen.
+
+[tools]
+rojo = "rojo-rbx/rojo@7.5.1"
